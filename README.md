@@ -1,4 +1,4 @@
-# AutoNexus | Módulo ERP de Gestión de Calidad (QM)
+# AutoNexus
 
 AutoNexus QM es una aplicación full-stack transaccional con arquitectura de microservicios, diseñada bajo los estándares visuales e interactivos de un sistema ERP corporativo (Brutalist UI). 
 
